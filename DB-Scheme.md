@@ -1,4 +1,4 @@
-![](https://i.imgur.com/dldtO0s.png)
+![](https://i.imgur.com/LuqYNEZ.png)
 
 # Users
 This table stores all data related to users. It contains:
@@ -58,6 +58,7 @@ This table used for confirming email and for forgot password action. Table consi
 * **user_id** - for binding to user in Users table;
 * **token** - it's unique key for security;
 * **type** - type of action (confirming email and forgot password);
+* **expired_at** - date when token expired
 # Progress
 Table for tracking user's progress. It has next fields:
 * **id** - unique key;
