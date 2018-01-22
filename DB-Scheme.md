@@ -1,4 +1,4 @@
-![](https://i.imgur.com/LuqYNEZ.png)
+![](https://i.imgur.com/4LLJP5B.png)
 
 # Users
 This table stores all data related to users. It contains:
@@ -42,12 +42,13 @@ The table contains the data needed to create graph of dependent skills. This tab
 * **parent_skill** – unique key for parent skill, needed to bind tables;
 * **related_skill** – unique key for realted skill, needed to bind tables;
 * **weight** – count of vacancies for skill.
-* **last_date** – count of connections for skills.
+* **last_date** – last date of updated vacancies and graph relations .
 # Graph_Skill_Vacancies
 The table contains the data needed to bind graph of skills with vacancy links. This table has next fields: 
 * **id** – unique key;
 * **graph_skill_id** – unique key for graph skill, needed to bind tables;
 * **vacancy_id** – unique key for vacancy, needed to bind tables;
+* **last_date** – last date of updated vacancies and graph relations .
 # Vacancies
 The table needed to store data about vacancies. This table has next fields: 
 * **id** – unique key;
